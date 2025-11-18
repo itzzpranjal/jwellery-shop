@@ -1,12 +1,19 @@
 import React from 'react'
-import Jewel from '../assets/jewel1.svg'
+import JewelAltOne from '../assets/OIP (1).jpg'
+import JewelAltTwo from '../assets/OIP (2).jpg'
+import JewelAltThree from '../assets/OIP (3).jpg'
 
 export default function Hero(){
   return (
     <section className="hero">
       <div className="container hero-inner">
         <div className="hero-visual">
-          <img src={Jewel} alt="jewel" style={{maxWidth:420,width:'100%'}} />
+          <div className="hero-gallery">
+            <img src={JewelAltOne} alt="Gold plated kundan necklace" />
+            <img src={JewelAltTwo} alt="Pearl and kundan choker" />
+            <img src={JewelAltThree} alt="Bridal jewellery showcase" />
+            <img src={JewelAltOne} alt="Layered kundan bangles" />
+          </div>
         </div>
         <div className="hero-copy">
           <h2>Rent Beautiful Jewellery with Ease and Convenience</h2>

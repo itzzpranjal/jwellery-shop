@@ -1,11 +1,13 @@
 import React from 'react'
-import Jewel from '../assets/jewel1.svg'
+import JewelOne from '../assets/OIP (1).jpg'
+import JewelTwo from '../assets/OIP (2).jpg'
+import JewelThree from '../assets/OIP (3).jpg'
 
 const items = [
-  {id:1,name:'Kundan Necklace',price:1200,desc:'Traditional kundan necklace, gold plated.'},
-  {id:2,name:'Polki Set',price:1500,desc:'Polki ring and earrings set.'},
-  {id:3,name:'Pearl Bracelet',price:600,desc:'Classy pearl bracelet for events.'},
-  {id:4,name:'Gold Ring',price:400,desc:'Elegant gold ring with kundan.'}
+  {id:1,name:'Kundan Necklace',price:1200,desc:'Traditional kundan necklace, gold plated.',image:JewelOne},
+  {id:2,name:'Polki Set',price:1500,desc:'Polki ring and earrings set.',image:JewelTwo},
+  {id:3,name:'Pearl Bracelet',price:600,desc:'Classy pearl bracelet for events.',image:JewelThree},
+  {id:4,name:'Gold Ring',price:400,desc:'Elegant gold ring with kundan.',image:JewelOne}
 ]
 
 export default function Products({onBook}){
@@ -15,7 +17,7 @@ export default function Products({onBook}){
       <div className="product-grid">
         {items.map(it=> (
           <div className="product-card" key={it.id}>
-            <img src={Jewel} alt={it.name} style={{width:'100%',borderRadius:8}} />
+            <img src={it.image} alt={it.name} className="product-image" />
             <h4>{it.name}</h4>
             <p className="muted">{it.desc}</p>
             <div className="product-footer">
